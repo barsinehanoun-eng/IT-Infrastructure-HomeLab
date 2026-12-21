@@ -45,9 +45,13 @@ The lab is being developed step by step using Ubuntu 24.04 LTS.
 ## Current Progress
 
 - Local development environment configured.
-- Git repository initialized.
+- Git repository initialized and connected to GitHub.
 - Linux user and group management exercises completed.
 - File ownership and permission management practiced.
+- Shared directory permissions and Setgid tested.
+- Basic Linux system monitoring practiced using `top`, `free`, and `ps`.
+- System resource usage analyzed (CPU, RAM, and Swap).
+- Technical documentation created for completed exercises.
 
 ## Project Status
 
